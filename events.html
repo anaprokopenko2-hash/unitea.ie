@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Events & Bookings | Unitéa</title>
+ <meta name="description" content="Explore book clubs, themed evenings and workshops at Unitéa in Dublin and book your place online.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bootstrap.min.css.css" >
+  <link rel="stylesheet" href="style.css.css" >
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <img src="logo.png" alt="Unitéa Logo" class="logo-img mr-2">
+
+       <a href="events.html" class="lang-link">EN</a>
+        <span>|</span>
+        <a href="events.html" class="lang-link">UA</a>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="events.html">Events</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        <a class="btn btn-book" href="bookatable.html">Book a Table</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+  <div class="container my-4">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Events &amp; bookings</li>
+      </ol>
+    </nav>
+
+    <h1 class="mb-3 text-center">Events &amp; bookings</h1>
+    
+    <div class="row mt-4">
+      
+      <aside class="col-md-3">
+        <div class="sidebar">
+          <input type="text" class="form-control mb-3" placeholder="Search events">
+          <h5>Filter</h5>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="filterEN">
+            <label class="form-check-label" for="filterEN">
+              English events
+            </label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="filterUA">
+            <label class="form-check-label" for="filterUA">
+              Ukrainian events
+            </label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="filterWorkshop">
+            <label class="form-check-label" for="filterWorkshop">
+              Workshops
+            </label>
+          <div class="event-side-card mt-4">
+  <img src="event.jpg" alt="Guests attending a book club event at Unitéa café" class="img-fluid event-side-photo">
+  <div class="event-side-text">
+    <h5>Community evenings</h5>
+    <p>Join friendly EN/UA book clubs, workshops and relaxed literary events at Unitéa.</p>
+  </div>
+</div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="col-md-6">
+        <div class="mb-3 text-center">
+          <button class="btn btn-sm btn-book mr-1">All events</button>
+          <button class="btn btn-sm btn-outline-secondary mr-1">Book clubs</button>
+          <button class="btn btn-sm btn-outline-secondary mr-1">Themed evenings</button>
+          <button class="btn btn-sm btn-outline-secondary">Workshops</button>
+        </div>
+
+        <article class="event-card">
+          <span class="badge-tag">EN · Book club</span>
+          <h5 class="mt-2">Modern Fiction Book Club</h5>
+          <p>Every second Thursday, 7:00 pm. We read one novel per month and discuss it in a relaxed atmosphere.</p>
+          <button class="btn btn-book btn-sm" onclick="openSimpleRegister('Modern Fiction Book Club')">
+            Register
+          </button>
+        </article>
+
+        <article class="event-card">
+          <span class="badge-tag">UA · Book club</span>
+          <h5 class="mt-2">Ukrainian Classics Reading Group</h5>
+          <p>Once a month, Saturday 6:00 pm. Bilingual discussions of Ukrainian classics and contemporary authors.</p>
+          <button class="btn btn-book btn-sm" onclick="openSimpleRegister('Ukrainian Classics Reading Group')">
+            Register
+          </button>
+        </article>
+
+        <article class="event-card extra-event">
+          <span class="badge-tag">Workshop</span>
+          <h5 class="mt-2">Creative Writing Workshop</h5>
+          <p>Small group workshop for people who want to write short stories and get friendly feedback.</p>
+          <button class="btn btn-book btn-sm" onclick="openSimpleRegister('Creative Writing Workshop')">
+            Register
+          </button>
+        </article>
+
+        <div class="text-center mt-3">
+          <button id="loadMoreBtn" class="btn btn-outline-secondary btn-sm" onclick="showMoreEvents()">
+            Load more
+          </button>
+        </div>
+      </section>
+
+           <aside class="col-md-3">
+        <div class="info-card mb-3">
+          <h5>Need a table?</h5>
+          <p>Reserve a quiet spot before you arrive.</p>
+          <a href="bookatable.html" class="btn btn-book btn-sm">Book a Table</a>
+        </div>
+        <div class="info-card">
+          <h5>How do events work?</h5>
+          <p>Choose an event, register online and arrive 10 minutes early to order your drink and get comfortable.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3 mb-md-0">
+          <a href="events.html" class="lang-link">EN</a>
+        <span>|</span>
+        <a href="events.html" class="lang-link">UA</a>
+
+      
+        </div>
+        <div class="col-md-4 mb-3 mb-md-0 text-center">
+          <div>Social media</div>
+          <div class="mt-2">
+            Instagram · TikTok · Facebook
+          </div>
+        </div>
+        <div class="col-md-4 text-md-right">
+          <div>Place where you feel at home </div>
+          <div>“Coffee, books & community in Dublin.”</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+  <script src="bootstrap.min.js"></script>
+  
+</body>
+</html>
